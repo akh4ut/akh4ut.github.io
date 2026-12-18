@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>明绣影院_明绣影院排片与影厅指南_明绣影院会员优惠观影</title>
+<meta name="description" content="明绣影院官方站点，提供每日排片、激光巨幕影厅介绍、会员储值与折扣观影、团体包场及观影服务说明，帮助观众快速了解明绣影院。">
+<meta name="keywords" content="明绣影院,明绣影院排片,明绣影院会员,激光巨幕,观影指南">
+<meta name="theme-color" content="#0f2b46">
+<link rel="canonical" href="https://www.mingxiu-cinema.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "明绣影院",
+  "description": "明绣影院是一家以激光巨幕与沉浸声场为特色的现代影城品牌，提供排片查询、会员优惠、包场定制与观影服务。",
+  "url": "https://www.mingxiu-cinema.example/",
+  "telephone": "+86-400-800-1288",
+  "priceRange": "¥¥",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "绣景路 88 号明绣中心 5 层",
+    "addressLocality": "杭州市",
+    "addressRegion": "浙江省",
+    "addressCountry": "CN"
+  },
+  "openingHours": "Mo-Su 09:00-24:00",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "2631"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#12233a;
+  --ink-soft:#41536b;
+  --brand:#0f2b46;
+  --brand-2:#1a6d8b;
+  --accent:#d4643a;
+  --accent-soft:#f7e3d7;
+  --paper:#f4f6f9;
+  --card:#ffffff;
+  --line:#dfe5ee;
+  --shadow:0 10px 30px rgba(15,43,70,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(15,43,70,.96);
+  backdrop-filter:blur(8px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.04em;color:#fff}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--accent),#e79a6b);
+  display:grid;place-items:center;font-size:1rem;color:#fff;
+}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{color:#e6eef7;padding:.45rem .7rem;border-radius:8px;font-size:.95rem}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.13);color:#fff}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:9px;padding:.35rem .6rem;font-size:1.15rem;line-height:1;cursor:pointer;
+}
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;
+    background:var(--brand);
+    padding:.5rem 4vw 1rem;
+    display:none;
+    border-bottom:1px solid rgba(255,255,255,.15);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .4rem;border-bottom:1px solid rgba(255,255,255,.08)}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 78% 18%,rgba(212,100,58,.34),transparent 46%),
+    linear-gradient(160deg,#0f2b46 0%,#173f61 55%,#1a6d8b 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4.4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(ellipse at center,rgba(255,255,255,.10),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.28;margin:.3rem 0 1rem;letter-spacing:.01em}
+.hero h1 span{color:#ffc9a8}
+.hero p{color:#d7e6f2;margin:0 0 1.4rem;max-width:52ch}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;color:#ffe3d2;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(212,100,58,.35)}
+.btn-primary:hover{background:#e0764b;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 22px 50px rgba(0,0,0,.30);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.6rem}
+.hero-stats div{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.7rem .5rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.35rem;color:#ffd0b3}
+.hero-stats span{font-size:.78rem;color:#c9dceb}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+
+/* sections */
+section{padding:clamp(2.2rem,5.5vw,4rem) 0}
+.section-head{margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);margin:.2rem 0 .5rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0;max-width:64ch}
+.tag-line{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.alt{background:#fff}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:980px){.g4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:820px){.g3,.g2{grid-template-columns:1fr}}
+@media (max-width:560px){.g4{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:0 2px 8px rgba(15,43,70,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d4e4}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.card .icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-size:1.2rem;margin-bottom:.6rem;
+}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-input{
+  flex:1 1 220px;min-width:180px;padding:.55rem .9rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(26,109,139,.15)}
+.result-note{font-size:.85rem;color:var(--ink-soft);width:100%}
+
+/* movie cards */
+.movie{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.movie:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.movie img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.movie-body{padding:.9rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.movie-body h3{margin:0;font-size:1.02rem}
+.meta{font-size:.82rem;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:.35rem}
+.pill{background:#eef3f8;color:var(--brand-2);border-radius:999px;padding:.1rem .55rem;font-size:.76rem}
+.movie-actions{margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.6rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  transition:all .18s ease;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fdeee6;border-color:var(--accent);color:var(--accent);font-weight:700}
+.fav-btn.saved{background:#e7f1f6;border-color:var(--brand-2);color:var(--brand-2);font-weight:700}
+
+/* hall showcase */
+.halls{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+@media (max-width:820px){.halls{grid-template-columns:1fr}}
+.hall{
+  border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);
+  display:grid;grid-template-columns:1fr 1fr;
+}
+@media (max-width:640px){.hall{grid-template-columns:1fr}}
+.hall img{height:100%;min-height:170px;object-fit:cover}
+.hall-info{padding:1rem 1.1rem}
+.hall-info h3{margin:.1rem 0 .4rem}
+.hall-info p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .6rem}
+.hall-spec{font-size:.82rem;color:var(--accent);font-weight:700}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fafc}
+.faq-q .mark{color:var(--accent);font-size:1.1rem;transition:transform .2s ease}
+.faq-item.open .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+/* stats band */
+.band{
+  background:linear-gradient(120deg,var(--brand),#1a6d8b);color:#fff;
+}
+.band .grid{gap:1.4rem}
+.band h2{color:#fff}
+.band p{color:#cfe0ee}
+.band-stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:1.2rem;text-align:center}
+.band-stat strong{display:block;font-size:clamp(1.5rem,4vw,2.2rem);color:#ffd0b3}
+.band-stat span{font-size:.88rem;color:#d5e4f0}
+
+/* timeline / weekly */
+.schedule{display:grid;gap:.7rem}
+.slot{
+  display:grid;grid-template-columns:110px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:.85rem 1rem;
+}
+@media (max-width:620px){.slot{grid-template-columns:1fr;gap:.3rem}}
+.slot time{font-weight:800;color:var(--brand-2);font-size:.95rem}
+.slot .name{font-weight:700}
+.slot .sub{font-size:.85rem;color:var(--ink-soft)}
+.slot .price{color:var(--accent);font-weight:800;white-space:nowrap}
+
+/* footer */
+.site-footer{background:#0b1f33;color:#b9cade;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer a{color:#b9cade;font-size:.9rem}
+.site-footer a:hover{color:#ffc9a8}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8ba3bb;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* back to top + toast */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(15,43,70,.94);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;z-index:80;opacity:0;pointer-events:none;transition:all .28s ease;
+  max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="明绣影院首页">
+      <span class="logo-mark" aria-hidden="true">绣</span>明绣影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="切换导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">品牌简介</a>
+      <a href="#films">近期排片</a>
+      <a href="#halls">影厅矩阵</a>
+      <a href="#member">会员权益</a>
+      <a href="#schedule">今日场次</a>
+      <a href="#faq">观影答疑</a>
+      <a href="#contact">到店指引</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">激光巨幕 · 沉浸声场 · 会员观影</span>
+        <h1 id="heroTitle">明绣影院：把每一部好电影，<span>放进恰到好处的光影里</span></h1>
+        <p>明绣影院以激光巨幕厅与 Dolby 全景声厅为核心，配合可调节观影座椅与低延迟放映系统，为观众提供稳定、舒适、细节清晰的观影体验。无论是周末家庭观影、朋友聚会首映场，还是团体包场与主题观影，明绣影院都能提供对应的场次与席位方案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">查看近期排片</a>
+          <a class="btn btn-ghost" href="#member">了解会员权益</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 厅</strong><span>全视听级影厅</span></div>
+          <div><strong>4.8 分</strong><span>观众综合评分</span></div>
+          <div><strong>每日 60+</strong><span>场次滚动排映</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="明绣影院激光巨幕主影厅内的观众席与银幕" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" class="alt" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">About Mingxiu Cinema</span>
+        <h2 id="introTitle">关于明绣影院：对放映品质的长期坚持</h2>
+        <p>明绣影院从硬件到服务建立了一整套标准。我们相信，观影体验的差异不只在银幕尺寸，更在亮度一致性、声场还原度、座椅舒适度与入场动线效率。以下四个维度，是明绣影院持续优化的核心方向。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>激光光源放映</h3>
+          <p>明绣影院全厅采用激光光源放映设备，亮度衰减慢、色域更宽，暗部层次在夜景与雾景镜头中表现更稳定，长时间观影也不易产生视觉疲劳。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">♪</div>
+          <h3>沉浸式声场调校</h3>
+          <p>主影厅配置 64 声道全景声系统，由专业声学团队按厅体结构逐点校准，对白清晰、低频收敛，避免中后排听感挤压。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⌘</div>
+          <h3>人体工学座椅</h3>
+          <p>座椅靠背倾角与扶手间距依据久坐数据调整，排距加宽至 1.15 米，配合独立杯架与小桌板，减少前后排遮挡。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◷</div>
+          <h3>场次时间友好</h3>
+          <p>明绣影院采用早场、黄金场、午夜场三段式编排，工作日晚间加密排片，周末上午加开亲子场，方便不同作息观众选座。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="films" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Now Showing</span>
+        <h2 id="filmsTitle">明绣影院近期排片与口碑片单</h2>
+        <p>下方片单按类型与上映档期整理，支持关键词搜索与标签筛选。点击「想看」可记录热度，点击「收藏」可标记你打算到明绣影院观看的场次。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="科幻" type="button">科幻</button>
+        <button class="chip" data-cat="剧情" type="button">剧情</button>
+        <button class="chip" data-cat="动画" type="button">动画</button>
+        <button class="chip" data-cat="悬疑" type="button">悬疑</button>
+        <button class="chip" data-cat="纪录" type="button">纪录</button>
+        <label class="result-note" for="filmSearch">搜索片名或导演：</label>
+        <input class="search-input" id="filmSearch" type="search" placeholder="例如：星河、导演名、动画" aria-describedby="resultNote">
+        <p class="result-note" id="resultNote" role="status">当前显示 6 部影片。</p>
+      </div>
+
+      <div class="grid g3" id="filmGrid">
+
+        <article class="movie" data-cat="科幻" data-keyword="星河 远航 王砚">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=80" alt="科幻影片《星河远航》在明绣影院激光巨幕厅映出的深空画面" loading="lazy">
+          <div class="movie-body">
+            <h3>星河远航</h3>
+            <p class="meta"><span class="pill">科幻</span><span>王砚 导演</span><span>142 分钟</span></p>
+            <p>一支深空补给船队在失联第七年重新发出信号，地面站不得不在信息残缺的情况下做出回收决定。明绣影院激光巨幕厅呈现该片 2.76:1 宽银幕版本时，星云层次与舱内微光对比尤其明显。</p>
+            <div class="movie-actions">
+              <button class="like-btn" type="button" data-like="128"><span aria-hidden="true">♥</span><span class="n">128</span></button>
+              <button class="fav-btn" type="button"><span aria-hidden="true">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-cat="剧情" data-keyword="长街 灯火 林知夏">
+          <img src="https://images.unsplash.com/photo-1460723237483-7a6dc9d0b212?auto=format&fit=crop&w=600&q=80" alt="剧情影片《长街灯火》的夜雨街景剧照，适合明绣影院安静影厅观赏" loading="lazy">
+          <div class="movie-body">
+            <h3>长街灯火</h3>
+            <p class="meta"><span class="pill">剧情</span><span>林知夏 导演</span><span>118 分钟</span></p>
+            <p>三家老店铺在一条即将改造的街道上各自撑住最后一年。影片大量采用自然光与实景拍摄，明绣影院在亮度校准上专门为该片做过一次复检，保证雨夜戏份不过曝。</p>
+            <div class="movie-actions">
+              <button class="like-btn" type="button" data-like="96"><span aria-hidden="true">♥</span><span class="n">96</span></button>
+              <button class="fav-btn" type="button"><span aria-hidden="true">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-cat="动画" data-keyword="纸鹤 来信 苏禾">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=80" alt="动画影片《纸鹤来信》在明绣影院亲子场的放映画面" loading="lazy">
+          <div class="movie-body">
+            <h3>纸鹤来信</h3>
+            <p class="meta"><span class="pill">动画</span><span>苏禾 导演</span><span>96 分钟</span></p>
+            <p>一个只会折纸鹤的小女孩，用一封封没有地址的信找回了搬走的邻居。明绣影院的亲子场次提供儿童增高坐垫与降音量模式，适合 6 岁以上观众全家共同观看。</p>
+            <div class="movie-actions">
+              <button class="like-btn" type="button" data-like="174"><span aria-hidden="true">♥</span><span class="n">174</span></button>
+              <button class="fav-btn" type="button"><span aria-hidden="true">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-cat="悬疑" data-keyword="第七 证人 郑崎">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80" alt="悬疑影片《第七证人》冷色调剧照，明绣影院午夜场排映" loading="lazy">
+          <div class="movie-body">
+            <h3>第七证人</h3>
+            <p class="meta"><span class="pill">悬疑</span><span>郑崎 导演</span><span>127 分钟</span></p>
+            <p>一场持续四十分钟的审讯，牵出六份互相矛盾的证词。影片音效设计细腻，明绣影院全屋全景声厅的侧环绕声道能还原证词中隐含的空间方向感。</p>
+            <div class="movie-actions">
+              <button class="like-btn" type="button" data-like="143"><span aria-hidden="true">♥</span><span class="n">143</span></button>
+              <button class="fav-btn" type="button"><span aria-hidden="true">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-cat="纪录" data-keyword="手上 春天 冯清">
+          <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=600&q=80" alt="纪录影片《手上的春天》手工匠人特写，明绣影院艺术影厅放映" loading="lazy">
+          <div class="movie-body">
+            <h3>手上的春天</h3>
+            <p class="meta"><span class="pill">纪录</span><span>冯清 导演</span><span>88 分钟</span></p>
+            <p>镜头跟随四位手工绣娘走过四季，记录针脚、丝线与时间的缓慢协作。明绣影院艺术影厅以 2K 高对比度放映还原织物纹理，并安排导演映后交流场。</p>
+            <div class="movie-actions">
+              <button class="like-btn" type="button" data-like="88"><span aria-hidden="true">♥</span><span class="n">88</span></button>
+              <button class="fav-btn" type="button"><span aria-hidden="true">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-cat="科幻" data-keyword="静静 下行 南宫序">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=80" alt="科幻影片《静静下行》的列车间镜头，明绣影院周末加开场次" loading="lazy">
+          <div class="movie-body">
+            <h3>静静下行</h3>
+            <p class="meta"><span class="pill">科幻</span><span>南宫序 导演</span><span>131 分钟</span></p>
+            <p>一列只在下行的地铁载着乘客，穿过不断重复的城市。影片的机械声与低频环境音在明绣影院杜比厅中层层展开，建议选择中区靠后位置获得最均衡的听感。</p>
+            <div class="movie-actions">
+              <button class="like-btn" type="button" data-like="112"><span aria-hidden="true">♥</span><span class="n">112</span></button>
+              <button class="fav-btn" type="button"><span aria-hidden="true">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="halls" class="alt" aria-labelledby="hallsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Screening Halls</span>
+        <h2 id="hallsTitle">明绣影院影厅矩阵：不同内容，匹配不同放映条件</h2>
+        <p>明绣影院共设 12 个影厅，按银幕规格、声场配置与座位密度划分四类。选厅时可以参考以下说明，也可以到售票窗口请值班员按影片类型与观影人数推荐。</p>
+      </div>
+      <div class="halls">
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=700&q=80" alt="明绣影院激光巨幕 IMAX 号厅的弧形银幕与阶梯观众席" loading="lazy">
+          <div class="hall-info">
+            <span class="hall-spec">21.5 米巨幕 · 320 座</span>
+            <h3>激光巨幕 A 厅</h3>
+            <p>明绣影院的主力厅，银幕宽度 21.5 米，采用弧形屏体与双机激光放映，适合科幻、动作与大场面战争题材。观众厅坡度经重新设计，最后五排座位不易被前排头部遮挡。</p>
+          </div>
+        </article>
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=80" alt="明绣影院全景声厅内的环绕音箱与暗场灯带" loading="lazy">
+          <div class="hall-info">
+            <span class="hall-spec">64 声道全景声 · 180 座</span>
+            <h3>全景声 B 厅</h3>
+            <p>重点服务于悬疑、惊悚与音乐类影片。顶部声道与侧环绕声道分层调校，低音炮下沉至座椅下沿高度，声音包围感明显但不压对白。</p>
+          </div>
+        </article>
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1552074284-5e88ef1aef18?auto=format&fit=crop&w=700&q=80" alt="明绣影院艺术影厅的小型放映空间与暖色座椅" loading="lazy">
+          <div class="hall-info">
+            <span class="hall-spec">75 座 · 支持映后交流</span>
+            <h3>艺术影厅 C 厅</h3>
+            <p>座位密度较低，便于安排导演映后谈、主题沙龙与小型影展。明绣影院在此厅常态放映纪录片与修复经典片，片单每月更新。</p>
+          </div>
+        </article>
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1585647347483-22b66260dfff?auto=format&fit=crop&w=700&q=80" alt="明绣影院亲子厅的宽排距座椅与可调节暖光照明" loading="lazy">
+          <div class="hall-info">
+            <span class="hall-spec">110 座 · 增宽排距</span>
+            <h3>亲子观影厅 D 厅</h3>
+            <p>整体音量校准至更柔和区间，照明保留低亮度引导灯，方便儿童离席。明绣影院在周末上午固定安排亲子场，并提供儿童坐垫与轻声提示服务。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="member" aria-labelledby="memberTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Membership</span>
+        <h2 id="memberTitle">明绣影院会员权益与储值方案</h2>
+        <p>明绣影院会员按储值额度分为三个等级，权益覆盖票价折扣、选座优先、生日观影与积分兑换。会员信息与储值记录都可在售票台或自助机上核验。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">Ⅰ</div>
+          <h3>绣卡会员</h3>
+          <p>储值 500 元起开通。享受普通厅票价八折、激光巨幕厅九折，每月获得 1 次免费升级选座机会，影票有效期延长至 24 个月。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">Ⅱ</div>
+          <h3>锦卡会员</h3>
+          <p>储值 1500 元起开通。全厅型统一七五折，购票可提前 48 小时选座，生日当月获赠一张 2D 观影券，积分按消费额 1:1 累计。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">Ⅲ</div>
+          <h3>御绣会员</h3>
+          <p>储值 3000 元起开通。全厅型七折，每年 4 次免费升级至全景声厅，可优先预约小型影展与映后交流场，专属客服协助团体包场。</p>
+        </article>
+      </div>
+      <div class="grid g4" style="margin-top:1.1rem">
+        <article class="card"><h3>积分兑换</h3><p>积分可换小食套餐、影票兑换券与周边，每月 1 日双倍累计。</p></article>
+        <article class="card"><h3>团体包场</h3><p>30 人以上可申请包场，含独立入场通道与定制片头字幕。</p></article>
+        <article class="card"><h3>观影券延期</h3><p>因故未使用的观影券可申请一次延期，线上登记当日生效。</p></article>
+        <article class="card"><h3>会员日</h3><p>每周三为明绣影院会员日，会员购票额外叠加一次折扣。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="bandTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">By The Numbers</span>
+        <h2 id="bandTitle">明绣影院的日常运转数据</h2>
+        <p>这些数字来自明绣影院日常运营记录，用于说明我们在放映稳定性与服务响应上的投入程度。</p>
+      </div>
+      <div class="grid g4">
+        <div class="band-stat"><strong>12</strong><span>影厅数量</span></div>
+        <div class="band-stat"><strong>2200+</strong><span>总座位数</span></div>
+        <div class="band-stat"><strong>60+</strong><span>每日场次</span></div>
+        <div class="band-stat"><strong>99.2%</strong><span>放映准点率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" class="alt" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Today's Slots</span>
+        <h2 id="scheduleTitle">今日场次示例与选座建议</h2>
+        <p>以下为工作日场次示例，实际排片以明绣影院售票台当日公示为准。选座时建议：巨幕厅选 6 至 9 排中区，全景声厅选 5 至 8 排略偏中轴位置，艺术影厅后区听感更均衡。</p>
+      </div>
+      <div class="schedule">
+        <div class="slot">
+          <time datetime="2026-12-03T09:40">09:40</time>
+          <div><span class="name">纸鹤来信 · 亲子场</span><div class="sub">D 厅 · 动画 / 96 分钟 · 降音量模式</div></div>
+          <div class="price">¥38</div>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-03T11:20">11:20</time>
+          <div><span class="name">手上的春天 · 艺术特别场</span><div class="sub">C 厅 · 纪录 / 88 分钟 · 含映后交流</div></div>
+          <div class="price">¥52</div>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-03T14:00">14:00</time>
+          <div><span class="name">长街灯火</span><div class="sub">B 厅 · 剧情 / 118 分钟</div></div>
+          <div class="price">¥46</div>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-03T16:35">16:35</time>
+          <div><span class="name">第七证人</span><div class="sub">A 厅 · 悬疑 / 127 分钟 · 全景声版</div></div>
+          <div class="price">¥58</div>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-03T19:30">19:30</time>
+          <div><span class="name">星河远航 · 黄金场</span><div class="sub">A 厅 · 科幻 / 142 分钟 · 2.76:1 宽银幕</div></div>
+          <div class="price">¥72</div>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-03T22:50">22:50</time>
+          <div><span class="name">静静下行 · 午夜场</span><div class="sub">B 厅 · 科幻 / 131 分钟</div></div>
+          <div class="price">¥44</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">FAQ</span>
+        <h2 id="faqTitle">明绣影院常见观影问题</h2>
+        <p>点击问题展开答案。若仍有疑问，可到明绣影院一层服务台咨询，或致电 400-800-1288。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">明绣影院需要提前多久到场？<span class="mark" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>建议提前 15 分钟到场取票与入场。激光巨幕 A 厅与全景声 B 厅开场前 5 分钟会做一次声场与画面自检，若迟到请从影厅后区通道轻声入座。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">会员储值可以退款吗？<span class="mark" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>明绣影院会员储值本金支持按未消费余额申请退回，需携带本人有效证件至售票台办理，赠送金额与已使用积分不计入退款范围。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">团体包场如何预约？<span class="mark" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>30 人以上可预约团体包场。御绣会员可由专属客服直接排期，其他观众可通过服务台登记意向，明绣影院会在一个工作日内确认场次与费用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以携带外带餐饮吗？<span class="mark" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>明绣影院允许携带包装完整、气味较小的饮品与轻食入场；为保障其他观众体验，请勿携带热汤、气味浓烈或需现场明火的食品。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">儿童观影需要购票吗？<span class="mark" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>身高 1.3 米以下儿童在家长陪同下可免票，但不占座；亲子厅提供儿童坐垫借用服务。部分特殊场次会提示建议观影年龄，请以当场所公示为准。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Visit Us</span>
+        <h2 id="contactTitle">到店指引与联系明绣影院</h2>
+        <p>明绣影院位于绣景路 88 号明绣中心 5 层，地铁三号线「绣景路站」B 口步行约 4 分钟。商场地下二层设有会员专用停车区，凭当日影票可抵扣两小时停车费。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>营业时间</h3>
+          <p>每日 09:00 至 24:00，首场开场前 30 分钟开启检票通道。节假日延长至末场散场。</p>
+        </article>
+        <article class="card">
+          <h3>服务热线</h3>
+          <p>400-800-1288（09:00—22:00）。包场、会员与团体票咨询可直转人工坐席。</p>
+        </article>
+        <article class="card">
+          <h3>无障碍服务</h3>
+          <p>每个影厅均预留轮椅席位，提供无障碍电梯直达通道。需要协助的观众可在到店前致电预约。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.2rem;display:flex;flex-wrap:wrap;gap:.7rem">
+        <button class="btn btn-primary" id="shareBtn" type="button">分享明绣影院</button>
+        <button class="btn btn-ghost" id="copyBtn" type="button" style="border-color:var(--brand-2);color:var(--brand-2)">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>明绣影院</h4>
+        <p style="font-size:.9rem;margin:0">明绣影院以激光巨幕与全景声影厅为核心，提供稳定放映、舒适观影环境与灵活会员权益，持续服务日常观影与团体包场需求。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">品牌简介</a></li>
+          <li><a href="#films">近期排片</a></li>
+          <li><a href="#halls">影厅矩阵</a></li>
+          <li><a href="#member">会员权益</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影服务</h4>
+        <ul>
+          <li><a href="#schedule">今日场次</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">到店指引</a></li>
+          <li><a href="#contact">团体包场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>地址：绣景路 88 号明绣中心 5 层</li>
+          <li>电话：400-800-1288</li>
+          <li>营业：每日 09:00—24:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 明绣影院 · 保留所有权利</span>
+      <span>明绣影院排片与会员信息以现场公示为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  if(toggle&&nav){
+    toggle.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        if(window.innerWidth<=900){
+          nav.classList.remove('open');
+          toggle.setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    if(!toast)return;
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var grid=document.getElementById('filmGrid');
+  var movies=grid?Array.prototype.slice.call(grid.querySelectorAll('.movie')):[];
+  var search=document.getElementById('filmSearch');
+  var note=document.getElementById('resultNote');
+  var activeCat='all';
+
+  function applyFilter(){
+    var q=(search&&search.value||'').trim().toLowerCase();
+    var shown=0;
+    movies.forEach(function(m){
+      var cat=m.getAttribute('data-cat')||'';
+      var kw=(m.getAttribute('data-keyword')||'')+' '+m.textContent.toLowerCase();
+      var catOk=(activeCat==='all')||(cat===activeCat);
+      var qOk=(q==='')||kw.toLowerCase().indexOf(q)>-1;
+      var visible=catOk&&qOk;
+      m.style.display=visible?'':'none';
+      if(visible)shown++;
+    });
+    if(note){
+      note.textContent='当前显示 '+shown+' 部影片'+(activeCat!=='all'?'（分类：'+activeCat+'）':'')+(q?'（关键词：'+search.value.trim()+'）':'')+'。';
+    }
+    if(shown===0&&note){note.textContent='未找到匹配影片，请尝试其他关键词或切换分类。';}
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      activeCat=c.getAttribute('data-cat')||'all';
+      applyFilter();
+    });
+  });
+  if(search){search.addEventListener('input',applyFilter);}
+  applyFilter();
+
+  /* 点赞 + 收藏 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest?e.target.closest('.like-btn'):null;
+    if(like){
+      var n=like.querySelector('.n');
+      var base=parseInt(like.getAttribute('data-like'),10)||0;
+      if(like.classList.toggle('liked')){
+        n.textContent=base+1;
+        showToast('已为这部影片增加想看热度');
+      }else{
+        n.textContent=base;
+        showToast('已取消想看');
+      }
+      return;
+    }
+    var fav=e.target.closest?e.target.closest('.fav-btn'):null;
+    if(fav){
+      var t=fav.querySelector('.t');
+      if(fav.classList.toggle('saved')){
+        fav.querySelector('span').textContent='★';
+        if(t)t.textContent='已收藏';
+        showToast('已收藏，可在明绣影院购票时优先参考');
+      }else{
+        fav.querySelector('span').textContent='☆';
+        if(t)t.textContent='收藏';
+        showToast('已取消收藏');
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 分享 / 复制链接 */
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.share){
+        navigator.share({title:'明绣影院',text:'明绣影院排片与会员权益',url:url}).catch(function(){showToast('分享已取消，可复制链接手动发送');});
+      }else{
+        showToast('分享提示：请复制地址栏链接发送给好友');
+      }
+    });
+  }
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动选择地址栏链接');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(err){showToast('复制失败，请手动选择地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  if(toTop){
+    toTop.addEventListener('click',function(){
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
